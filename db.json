@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "5bfa",
+      "firstName": "narasimha",
+      "lastName": "Mr",
+      "phone": "0773002700",
+      "email": "ram@gmail.com"
+    },
+    {
+      "id": "7e8f",
+      "firstName": "Premkumar",
+      "lastName": "Mm",
+      "phone": "1234567890",
+      "email": "syam@gmail.com"
+    }
+  ]
+}
